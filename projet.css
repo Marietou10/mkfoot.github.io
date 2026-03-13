@@ -1,0 +1,200 @@
+/* 
+
+ */
+ body{
+  background-color: white;}
+  #principal{
+padding: 0px;
+background-color: white;
+width: 1500px;
+height: 800px;
+position: relative;
+} 
+#entete{
+    background-color: black;
+    width:1500px; 
+    height: 50px;}
+  #menu{
+    background-color: black;
+    width: 1500px;
+    height: 40px;}
+a{
+  color: white;
+  padding: 10px;
+  display: inline-block;}
+.active{
+  background-color: white;
+  color: black;
+  border-radius: 5px;}
+li:hover{
+   background-color: white;
+   color: black;}
+  header.site_header{
+  font-family: 'Times New Roman', Times, serif;
+  background-color:darkgreen;
+  color:white;
+  text-align: center;
+  padding: 40px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4)}
+body.page_index {
+    background-image: url(pelouse.jpg.jpg);}
+  
+header h1{
+   text-align: center;
+    margin: 0;
+  font-size: 2.5rem;
+  color: white;}
+.centre{
+  display: inline;
+   margin: auto;}
+body.page_presentation{
+ font-family: Arial, sans-serif;
+    background-color: white;
+    margin:0;
+}
+section.page_presentation{
+border: 3px solid darkgreen; 
+    background-color: white; 
+    border-radius: 12px;
+    box-shadow: 0 5 15px rgba(0,0,0,0.1);
+    max-width: 900px;
+    margin: 20px auto; 
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+h2{
+  color: darkgreen;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  border-bottom: 2px solid gold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+  
+img.page_presentation{
+  width:100%;
+    height: auto;}
+ul{
+line-height: 1.8;}
+
+
+footer{
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+    background-color:darkgreen;
+    color:white;}
+body.page_celebrites{
+   background-color: white;
+   font-family: Arial,sans-serif;
+   color: #333;
+   margin: 0;
+   padding: 0;
+  }
+h1{
+     font-size: 40px;
+    text-align: center;
+    font-size: 2,5rem;
+    }
+p.header{
+  color: white;
+  font-style: italic;
+   margin-top: 10px;
+   font-size: 1.1rem;}
+h1.header{
+    color: white;}
+img.page_celebrites{
+  height: auto;
+width: 100%;}
+ :hover.page_celebrites {
+    transform: translateY(-5px);}
+.galerie{
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+   margin: 40px;
+  }
+.carte{
+  background-color: white;
+  width: 220px;
+  text-align: center;
+  border: 3px solid darkgreen;
+  border-radius: 10px;
+  padding: 15px;
+  border-color: darkgreen;
+}
+.carte img{
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+  }
+.carte h2{
+  color: darkgreen;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  border-bottom: 2px solid gold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+.carte p {
+ width: 100%;
+font-size: 14px;
+}
+body.page_competitions{
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: color #e8f5e8;
+  
+}
+.page_competitions:hover {
+  transform: translateY(-5px);
+}
+h2.page_competitions{
+  color: darkgreen;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  border-bottom: 2px solid gold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+img.page_competitions{
+  width:100%;
+  height:auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  object-fit:contain;
+}
+p.page_competitions{
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: justify;
+  margin: 10px auto;
+  max-width: 1000px;
+  color: black;
+  
+
+}
+p.conclusion{
+  font-style: italic;
+  color: darkgreen; 
+  margin-top: 10px;
+  font-size: 1rem;}
+.can_video video {
+  max-width: 100%;
+  border: 3px solid darkgreen;
+  border-radius: 10px;
+  display: block;
+margin-left: auto;
+margin-right: auto;
+}
+.can_video .caption{
+  margin-top: 10px;
+  color: darkgreen;
+font-weight: bold;
+font-size: 16px;
+text-align: center;}
+.video_bordered{
+   width: 100%;
+   height: auto;
+  border: 3px solid darkgreen;
+border-radius: 10px;
+margin-bottom: 10px;}
